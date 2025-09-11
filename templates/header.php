@@ -68,6 +68,39 @@ if (!isset($_SESSION['role'])) {
             transition: margin-left 0.3s ease;
         }
 
+        body {
+            padding-top: 20px;
+            transition: padding-left 0.3s ease;
+        }
+
+        .container-fluid {
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            width: 100%;
+            max-width: none;
+        }
+
+        .row {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            width: 100%;
+        }
+
+        .col-lg-2 {
+            flex: 0 0 250px !important;
+            max-width: 250px !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            position: relative;
+            z-index: 999; 
+        }
+
+        .col-lg-10 {
+            flex: 1;
+            padding-left: 20px !important;
+            padding-right: 20px !important;
+        }
+
         footer {
             margin-left: 250px;
             transition: margin-left 0.3s ease;

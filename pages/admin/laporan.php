@@ -87,6 +87,7 @@ $daftar_pengeluaran = mysqli_query($koneksi, "
                     </div>
                 </form>
 
+
                 <!-- Ringkasan -->
                 <div class="row text-white mb-4">
                     <div class="col-md-4">
@@ -170,7 +171,12 @@ $daftar_pengeluaran = mysqli_query($koneksi, "
                         <?php } ?>
                     </tbody>
                 </table>
-
+                <!-- Tombol Ekspor -->
+                <div class="mb-3">
+                    <a href="laporan_export.php?bulan=<?= $bulan_filter ?>&tahun=<?= $tahun_filter ?>&tipe=pdf" class="btn btn-danger">
+                        <i class="bi bi-file-earmark-pdf"></i> Ekspor PDF
+                    </a>
+                </div>
             </div>
         </div>
     </div>
